@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Digite uma fruta: <br><br>
+    <input type="text" id="get_fruta"> <br><br>
+    <button onclick="getFruta()">Pesquisar</button> <br><br>
+    <div id="mensagem"></div>
+</body>
+</html>
+<script>
+    
+    var listaFrutas = ['banana', 'maçã', 'uva']
+
+    function getFruta(){
+        var fruta = get_fruta.value;
+
+        if(listaFrutas.includes(fruta.toLowerCase())) {
+            mensagem.innerHTML = `A fruta ${fruta} existe na lista!`;
+        } else {
+            mensagem.innerHTML = `Não existe a fruta ${fruta} na lista!`;
+        }
+    }
+</script>

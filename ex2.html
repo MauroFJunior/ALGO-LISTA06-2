@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Destino de viagem: <br><br>
+    <input type="text" id="get_destino"> <br><br>
+    <button onclick="addDestino()">Adicionar</button> <br><br>
+    <button onclick="getDestino1()">Primeira viagem</button>
+    <button onclick="getDestino3()">Segunda viagem</button>
+    <button onclick="getDestinoN()">Terceira viagem</button>
+    <div id="mensagem"></div>
+</body>
+</html>
+<script>
+    
+    var listaDestinos = [];
+
+    function addDestino(){
+        var destino = get_destino.value;
+
+        listaDestinos.push(destino);
+        console.log(listaDestinos);
+    }
+
+    function getDestino1(){
+        if(listaDestinos[0] == undefined) {
+            mensagem.innerHTML = `Ainda não viajou`;
+        } else mensagem.innerHTML = `${listaDestinos[0]}`;
+    }
+
+    function getDestino3(){
+        if(listaDestinos[2] == undefined) {
+        mensagem.innerHTML = `Ainda não fez a terceira viagem`;
+        } else mensagem.innerHTML = `${listaDestinos[2]}`;
+    }
+
+    function getDestinoN(){
+        if(listaDestinos[0] == undefined) {
+            mensagem.innerHTML = `Ainda não viajou`;
+        } else mensagem.innerHTML = `${listaDestinos[listaDestinos.length-1]}`;
+    }
+</script>

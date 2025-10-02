@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Cadastre um filme: <br><br>
+    <input type="text" id="get_filme"> <br><br>
+    <button onclick="getfilme()">Cadastrar filme</button>
+    <div id="mensagem"></div>
+</body>
+</html>
+<script>
+    
+    var listafilmes = [];
+
+    function getfilme(){
+        var filme = get_filme.value;
+
+        listafilmes.push(filme);
+        
+        if(listafilmes.length < 3) {
+            mensagem.innerHTML = `Seu filme favorito: ${listafilmes[0]} <br>
+                            Seu terceiro filme favorito: Ainda não existe <br>
+                            Total de filmes cadastrados: ${listafilmes.length}`;
+
+        } else {
+            mensagem.innerHTML = `Seu filme favorito: ${listafilmes[0]} <br>
+                            Seu terceiro filme favorito: ${listafilmes[2]} <br>
+                            Total de filmes cadastrados: ${listafilmes.length}`;
+        }
+        
+    }
+</script>

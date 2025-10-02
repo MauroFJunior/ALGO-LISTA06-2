@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Cadastre um filme: <br><br>
+    <input type="text" id="get_filme"> <br><br>
+    <button onclick="getfilme()">Cadastrar filme</button>
+    <div id="mensagem"></div>
+</body>
+</html>
+<script>
+    
+    var listafilmes = [];
+    var i = 0;
+
+    function getfilme(){
+        var filme = get_filme.value;
+
+        listafilmes.push(filme);
+        
+        if((listafilmes.length-1) % 2 == 0 || listafilmes.length-1 == 0) {
+            mensagem.innerHTML += `<br><span style="color: blue">${listafilmes[i++]}</span>`;
+        } else {
+            mensagem.innerHTML += `<br><span style="color: red">${listafilmes[i++]}</span>`;
+        }
+        
+    }
+</script>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Cadastre um bairro: <br><br>
+    <input type="text" id="get_bairro"> <br><br>
+    <button onclick="addBairro()">Cadastrar bairro</button> <br><br>
+    Digite o numero que deseja lembrar: <br><br>
+    <input type="number" id="get_i" min="1">
+    <button onclick="getBairro()">Relembrar moradia</button><br><br>
+    <div id="mensagem"></div>
+</body>
+</html>
+<script>
+    
+    var listaBairros = [];
+
+    function addBairro(){
+        var bairro = get_bairro.value;
+
+        listaBairros.push(bairro);
+    }
+
+    function getBairro(){
+        var i = Number(get_i.value) - 1;
+
+        if (i > listaBairros.length - 1) {
+            mensagem.innerHTML = `Você ainda não morou num ${i+1}° bairro.`
+        } else mensagem.innerHTML = listaBairros[i];
+    }
+</script>
